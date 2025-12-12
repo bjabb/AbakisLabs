@@ -8,7 +8,7 @@ export function Contact() {
   const [copiedEmail, setCopiedEmail] = useState(false);
   
   //todo: remove mock functionality - replace with actual contact info
-  const email = "contact@datascienceportfolio.com";
+  const email = "contact@abakislabs.com";
 
   const copyEmail = () => {
     navigator.clipboard.writeText(email);
