@@ -4,16 +4,27 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
 
+//todo: replace with actual social links
+const SOCIAL_LINKS = {
+  linkedin: "https://linkedin.com/company/abakislabs",
+  github: "https://github.com/abakislabs",
+  youtube: "https://youtube.com/@abakislabs",
+};
+
 export function Contact() {
   const [copiedEmail, setCopiedEmail] = useState(false);
   
-  //todo: remove mock functionality - replace with actual contact info
+  //todo: replace with actual contact info
   const email = "contact@abakislabs.com";
 
   const copyEmail = () => {
     navigator.clipboard.writeText(email);
     setCopiedEmail(true);
     setTimeout(() => setCopiedEmail(false), 2000);
+  };
+
+  const openLink = (url: string) => {
+    window.open(url, "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -23,8 +34,8 @@ export function Contact() {
           <div className="space-y-4">
             <h2 className="text-4xl md:text-5xl font-bold">Get in Touch</h2>
             <p className="text-xl text-muted-foreground">
-              Interested in collaboration or have questions about my work? 
-              I'd love to hear from you.
+              Interested in collaboration or have questions about our work? 
+              We'd love to hear from you.
             </p>
           </div>
 
@@ -32,7 +43,7 @@ export function Contact() {
             <CardHeader>
               <CardTitle>Contact Information</CardTitle>
               <CardDescription>
-                Connect with me through any of these channels
+                Connect with us through any of these channels
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-4">
@@ -46,7 +57,7 @@ export function Contact() {
                   data-testid="button-copy-email"
                 >
                   {copiedEmail ? (
-                    <Check className="h-4 w-4 text-success" />
+                    <Check className="h-4 w-4 text-primary" />
                   ) : (
                     <Copy className="h-4 w-4" />
                   )}
@@ -58,7 +69,7 @@ export function Contact() {
                   variant="outline" 
                   className="flex-1"
                   data-testid="button-linkedin"
-                  onClick={() => console.log('LinkedIn clicked')}
+                  onClick={() => openLink(SOCIAL_LINKS.linkedin)}
                 >
                   <Linkedin className="h-5 w-5 mr-2" />
                   LinkedIn
@@ -67,7 +78,7 @@ export function Contact() {
                   variant="outline" 
                   className="flex-1"
                   data-testid="button-github"
-                  onClick={() => console.log('GitHub clicked')}
+                  onClick={() => openLink(SOCIAL_LINKS.github)}
                 >
                   <Github className="h-5 w-5 mr-2" />
                   GitHub
@@ -78,7 +89,7 @@ export function Contact() {
                 variant="outline" 
                 className="w-full"
                 data-testid="button-youtube"
-                onClick={() => console.log('YouTube clicked')}
+                onClick={() => openLink(SOCIAL_LINKS.youtube)}
               >
                 <SiYoutube className="h-5 w-5 mr-2" />
                 YouTube
