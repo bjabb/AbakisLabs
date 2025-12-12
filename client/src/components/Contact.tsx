@@ -1,5 +1,5 @@
 import { Mail, Github, Linkedin, Copy, Check } from "lucide-react";
-import { SiX } from "react-icons/si";
+import { SiYoutube } from "react-icons/si";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
@@ -77,11 +77,11 @@ export function Contact() {
               <Button 
                 variant="outline" 
                 className="w-full"
-                data-testid="button-twitter"
-                onClick={() => console.log('Twitter clicked')}
+                data-testid="button-youtube"
+                onClick={() => console.log('YouTube clicked')}
               >
-                <SiX className="h-5 w-5 mr-2" />
-                Twitter / X
+                <SiYoutube className="h-5 w-5 mr-2" />
+                YouTube
               </Button>
             </CardContent>
           </Card>

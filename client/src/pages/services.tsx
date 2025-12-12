@@ -59,7 +59,7 @@ export default function Services() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex h-14 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link href="/">
-              <span className="text-lg font-bold bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent" data-testid="link-logo">
+              <span className="text-lg font-bold bg-gradient-to-r from-primary via-primary/80 to-primary/40 bg-clip-text text-transparent" data-testid="link-logo">
                 Abakis Labs
               </span>
             </Link>
@@ -89,7 +89,7 @@ export default function Services() {
             <div className="space-y-4 mb-12">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold">
                 Our{" "}
-                <span className="bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-primary via-primary/80 to-primary/40 bg-clip-text text-transparent">
                   Services
                 </span>
               </h1>
